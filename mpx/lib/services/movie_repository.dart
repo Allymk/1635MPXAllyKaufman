@@ -6,10 +6,7 @@ import 'package:http/http.dart' as http;
 import '../models/movie.dart';
 
 class ApiConfig {
-  static const String apiKey = String.fromEnvironment(
-    'TMDB_API_KEY',
-    defaultValue: '93e193809790aa9bd562d5fe5b0b4a74',
-  );
+  static const String apiKey = String.fromEnvironment('TMDB_API_KEY');
   static const String host = 'api.themoviedb.org';
 }
 
