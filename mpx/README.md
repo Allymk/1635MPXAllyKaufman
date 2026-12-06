@@ -14,13 +14,13 @@ ReelMatch is for any movie lover who is indecisive. Personally, as someone who l
 I used the TMDB API for this project. 
 - https://developer.themoviedb.org/docs/getting-started
 
-## ScreenShots
+### Screenshots
 
-# Launch Page:
+## Launch Page:
 <img width="280" alt="Screenshot_1796584010" src="https://github.com/user-attachments/assets/5e44b4b4-2a42-4f3b-bfd6-0f08815c053e" />
 
 
-# Discover Page:
+## Discover Page:
 <img width="280" alt="Screenshot_1796584036" src="https://github.com/user-attachments/assets/323804c3-fa02-421e-97c8-b22062dad159" />
 
 
@@ -34,13 +34,19 @@ Undo Feature:
 
 Genre Filter:
 
-Library Tab:
+## Library Tab:
 
-Empty States:
+# Empty States:
+ - <img width="1080" height="2424" alt="Screenshot_1796584431" src="https://github.com/user-attachments/assets/990ef26b-a005-4896-bb36-d95c669b70b1" />
+ - <img width="1080" height="2424" alt="Screenshot_1796584436" src="https://github.com/user-attachments/assets/301d184c-c455-4de3-a88d-53536bc160c3" />
 
-Liked/Disliked Tabs (non-empty):
+# Liked/Disliked Tabs (non-empty):
+- <img width="1080" height="2424" alt="Screenshot_1796584476" src="https://github.com/user-attachments/assets/00662250-0648-4ce1-926a-25c4c1737ed3" />
+- <img width="1080" height="2424" alt="Screenshot_1796584480" src="https://github.com/user-attachments/assets/ad7e9b22-f216-401b-b5dd-0f4e8a40f365" />
 
-Movie Detail Screen:
+# Movie Detail Screen:
+- <img width="1080" height="2424" alt="Screenshot_1796584489" src="https://github.com/user-attachments/assets/40dc3bbd-b70e-4406-8b55-27250621b63a" />
+
 
 
 
