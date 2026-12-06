@@ -20,7 +20,7 @@ I used the TMDB API for this project.
 <img width="280" alt="Screenshot_1796584010" src="https://github.com/user-attachments/assets/5e44b4b4-2a42-4f3b-bfd6-0f08815c053e" />
 
 
-Discover Page:
+# Discover Page:
 <img width="280" alt="Screenshot_1796584036" src="https://github.com/user-attachments/assets/323804c3-fa02-421e-97c8-b22062dad159" />
 
 
