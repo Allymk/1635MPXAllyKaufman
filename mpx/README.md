@@ -25,15 +25,18 @@ I used the TMDB API for this project.
 
 
 Movie Card Back:
-
-
+- <img width="280" alt="Screen Recording 2026-12-06 141105" src="https://github.com/user-attachments/assets/458b4a49-926f-44ce-a005-b08a6df5c87e" />
 
 Swipe Feature:
+- <img width="280" alt="Screen Recording 2026-12-06 140854" src="https://github.com/user-attachments/assets/db319049-4cc1-4967-ac5f-eff490907243" />
+- <img width="280" alt="Screen Recording 2026-12-06 140854 (1)" src="https://github.com/user-attachments/assets/c7bcdf91-5e16-4214-898c-2caca24483bb" />
 
 Undo Feature:
+- <img width="280" src="https://github.com/user-attachments/assets/4194c95f-0a2c-49d3-8a84-2971f6fd9d89" />
+
 
 Genre Filter:
-- <img width="280" alt="Screen Recording 2026-12-06 141257" src="https://github.com/user-attachments/assets/cda7f7a6-fe7b-4d74-8248-a0f5ad696f38" />
+- <img width="280" alt="Screen Recording 2026-12-06 141257 (1)" src="https://github.com/user-attachments/assets/22620de5-2688-4acb-af7b-3e07ddc443e3" />
 
 
 ## Library Tab:
