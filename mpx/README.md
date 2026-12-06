@@ -54,7 +54,7 @@ I used the TMDB API for this project.
 
 # MVVM Diagram
 - <img width="500" alt="mvvm_diagram_basic" src="https://github.com/user-attachments/assets/bbb32ebd-cfe7-4c3c-9869-8c12cc41a392" />
-- Solid Arrow shows classes that call or use each other directly. The dashed arrows show classes that are connected indirectly. In this case DiscoverViewModel asks SwipesViewModel whether a movie has already been liked or disliked to keep it out of the movie card deck, and only a SwipesViewModel function (hasSeen) making the connection indirect.
+- Solid Arrow shows classes that call or use each other directly. The dashed arrows show classes that are connected indirectly. In this case DiscoverViewModel asks SwipesViewModel whether a movie has already been liked or disliked to keep it out of the movie card deck, and only a SwipesViewModel function (hasSeen) is passed in making the connection indirect.
 
 
 
