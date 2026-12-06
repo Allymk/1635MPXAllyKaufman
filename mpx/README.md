@@ -14,7 +14,7 @@ ReelMatch is for any movie lover who is indecisive. Personally, as someone who l
 I used the TMDB API for this project. 
 - https://developer.themoviedb.org/docs/getting-started
 
-### Screenshots
+## Screenshots
 
 ## Launch Page:
 <img width="280" alt="Screenshot_1796584010" src="https://github.com/user-attachments/assets/5e44b4b4-2a42-4f3b-bfd6-0f08815c053e" />
@@ -33,6 +33,8 @@ Swipe Feature:
 Undo Feature:
 
 Genre Filter:
+- <img width="280" alt="Screen Recording 2026-12-06 141257" src="https://github.com/user-attachments/assets/cda7f7a6-fe7b-4d74-8248-a0f5ad696f38" />
+
 
 ## Library Tab:
 
