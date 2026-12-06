@@ -56,6 +56,38 @@ I used the TMDB API for this project.
 - <img width="500" alt="mvvm_diagram_basic" src="https://github.com/user-attachments/assets/bbb32ebd-cfe7-4c3c-9869-8c12cc41a392" />
 - Solid Arrow shows classes that call or use each other directly. The dashed arrows show classes that are connected indirectly. In this case DiscoverViewModel asks SwipesViewModel whether a movie has already been liked or disliked to keep it out of the movie card deck, and only a SwipesViewModel function (hasSeen) is passed in making the connection indirect.
 
+# Build Instructions
+
+## Requirements
+- Flutter SDK with Dart 3.13.2
+- Phone Emulator
+- TMDB API key
+
+## Setup
+
+1. Clone the repository and CD into the project folder
+   - git clone https://github.com/Allymk/1635MPXAllyKaufman
+   - cd mpx
+2. Add your API key into a config.json file at the root of the project.
+   - {
+     "TMDB_API_KEY": "your_api_key_here"
+   }  
+3. Install dependencies
+   - flutter pub get
+4. Generate the app icon and launch screens - only run this once
+   - dart run flutter_launcher_icons
+   - dart run flutter_native_splash:create
+5. Run the app on an emulator
+   - flutter run --dart-define-from-file=config.json
+  
+## Dependencies
+- flutter - UI framework
+- provider - state management
+- http - calls the TMDB API
+- cupertino icons - default icons
+- flutter_launcher_icons - generates app icon
+- flutter_native_splash - generates the launch screen
+
 
 
 
