@@ -21,6 +21,7 @@ I used the TMDB API for this project.
 
 
 Discover Page:
+<img width="280" alt="Screenshot_1796584036" src="https://github.com/user-attachments/assets/323804c3-fa02-421e-97c8-b22062dad159" />
 
 
 Movie Card Back:
