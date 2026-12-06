@@ -4,7 +4,7 @@ import 'package:provider/provider.dart';
 import 'services/movie_repository.dart';
 import 'viewmodels/discover_viewmodel.dart';
 import 'viewmodels/swipes_viewmodel.dart';
-import 'views/home_shell.dart';
+import 'views/navigation.dart';
 
 /// Deep cinema indigo with an amber accent. Colors come from a Material 3
 /// ColorScheme so foreground/background pairs meet WCAG AA contrast.
