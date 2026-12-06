@@ -17,7 +17,7 @@ I used the TMDB API for this project.
 ## ScreenShots
 
 # Launch Page:
-<img width="1080" height="2424" alt="Screenshot_1796584010" src="https://github.com/user-attachments/assets/5e44b4b4-2a42-4f3b-bfd6-0f08815c053e" />
+<img width="280" alt="Screenshot_1796584010" src="https://github.com/user-attachments/assets/5e44b4b4-2a42-4f3b-bfd6-0f08815c053e" />
 
 
 Discover Page:
