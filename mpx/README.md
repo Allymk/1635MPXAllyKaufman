@@ -37,15 +37,15 @@ Genre Filter:
 ## Library Tab:
 
 # Empty States:
- - <img width="1080" height="2424" alt="Screenshot_1796584431" src="https://github.com/user-attachments/assets/990ef26b-a005-4896-bb36-d95c669b70b1" />
- - <img width="1080" height="2424" alt="Screenshot_1796584436" src="https://github.com/user-attachments/assets/301d184c-c455-4de3-a88d-53536bc160c3" />
+ - <img width="280" alt="Screenshot_1796584431" src="https://github.com/user-attachments/assets/990ef26b-a005-4896-bb36-d95c669b70b1" />
+ - <img width="280" alt="Screenshot_1796584436" src="https://github.com/user-attachments/assets/301d184c-c455-4de3-a88d-53536bc160c3" />
 
 # Liked/Disliked Tabs (non-empty):
-- <img width="1080" height="2424" alt="Screenshot_1796584476" src="https://github.com/user-attachments/assets/00662250-0648-4ce1-926a-25c4c1737ed3" />
-- <img width="1080" height="2424" alt="Screenshot_1796584480" src="https://github.com/user-attachments/assets/ad7e9b22-f216-401b-b5dd-0f4e8a40f365" />
+- <img width="280" alt="Screenshot_1796584476" src="https://github.com/user-attachments/assets/00662250-0648-4ce1-926a-25c4c1737ed3" />
+- <img width="280" alt="Screenshot_1796584480" src="https://github.com/user-attachments/assets/ad7e9b22-f216-401b-b5dd-0f4e8a40f365" />
 
 # Movie Detail Screen:
-- <img width="1080" height="2424" alt="Screenshot_1796584489" src="https://github.com/user-attachments/assets/40dc3bbd-b70e-4406-8b55-27250621b63a" />
+- <img width="280" alt="Screenshot_1796584489" src="https://github.com/user-attachments/assets/40dc3bbd-b70e-4406-8b55-27250621b63a" />
 
 
 
