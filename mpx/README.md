@@ -53,7 +53,7 @@ I used the TMDB API for this project.
 - <img width="280" alt="Screenshot_1796584489" src="https://github.com/user-attachments/assets/40dc3bbd-b70e-4406-8b55-27250621b63a" />
 
 # MVVM Diagram
-- <img width="500" alt="mvvm_diagram_basic (1)" src="https://github.com/user-attachments/assets/d9c4bdae-2b77-4266-90ec-9e1e240ec991" />
+- <img width="500" alt="mvvm_diagram_basic (2)" src="https://github.com/user-attachments/assets/477ca917-6f50-4897-a2f1-6b2c885f6e7b" />
 - Solid Arrow shows classes that call or use each other directly. The dashed arrows show classes that are connected indirectly. In this case DiscoverViewModel asks SwipesViewModel whether a movie has already been liked or disliked to keep it out of the movie card deck, and only a SwipesViewModel function (hasSeen) is passed in making the connection indirect.
 
 # Build Instructions
