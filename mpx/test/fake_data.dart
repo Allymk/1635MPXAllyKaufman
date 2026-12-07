@@ -1,6 +1,7 @@
 import 'package:mpx/models/movie.dart';
 import 'package:mpx/services/movie_repository.dart';
 
+///fake data for testing
 const inception = Movie(
   id: 1,
   title: 'Inception',

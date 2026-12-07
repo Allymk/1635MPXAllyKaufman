@@ -10,7 +10,7 @@ import '../fake_data.dart';
 Widget createApp(FakeMovieRepository repo) =>
     MovieMatchApp(repository: repo, swipes: SwipesViewModel());
 
-/// makes the tests run on a phone sized screen
+/// makes the tests run on a phone sized screen - for accurate testing
 void usePhoneSize(WidgetTester tester) {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3.0;

@@ -6,8 +6,7 @@ import 'viewmodels/discover_viewmodel.dart';
 import 'viewmodels/swipes_viewmodel.dart';
 import 'views/navigation.dart';
 
-/// Deep cinema indigo with an amber accent. Colors come from a Material 3
-/// ColorScheme so foreground/background pairs meet WCAG AA contrast.
+/// theme colors
 const Color _seed = Color(0xFF3D2C8D);
 const Color _amber = Color(0xFFFFC107);
 
@@ -78,7 +77,7 @@ class MovieMatchApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         title: 'ReelMatch',
         theme: _buildTheme(),
-        // Respect system text size, but keep layouts usable at the extremes.
+        // respect system text size
         builder: (context, child) {
           final mq = MediaQuery.of(context);
           return MediaQuery(

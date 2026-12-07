@@ -61,7 +61,7 @@ class TmdbRepository implements MovieRepository {
     return response.body;
   }
 
-  /// JSON decoding happens on a background isolate to keep the UI smooth.
+  /// JSON decoding happens on a background isolate to keep the UI smooth
   Future<T> _parse<T>(T Function(String) parser, String body) async {
     try {
       return await compute(parser, body);

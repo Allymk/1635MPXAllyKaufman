@@ -202,7 +202,7 @@ class DiscoverViewModel extends ChangeNotifier {
     }
   }
 
-  /// Command: remove the top card after a swipe
+  /// remove the top card after a swipe
   void dismissCurrent() {
     if (_state.deck.isEmpty) return;
     _emit(_state.copyWith(deck: List.unmodifiable(_state.deck.skip(1))));

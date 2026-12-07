@@ -67,7 +67,7 @@ class FlipCardState extends State<FlipCard>
           return Transform(
             alignment: Alignment.center,
             transform: Matrix4.identity()
-              ..setEntry(3, 2, 0.0012) // perspective
+              ..setEntry(3, 2, 0.0012)
               ..rotateY(t * math.pi),
             child: showBack
                 // flip it again.

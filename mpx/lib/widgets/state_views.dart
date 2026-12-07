@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../services/movie_repository.dart';
 
+///messages for different error states
 String errorMessage(MovieErrorType? type) {
   switch (type) {
     case MovieErrorType.network:
@@ -16,6 +17,7 @@ String errorMessage(MovieErrorType? type) {
   }
 }
 
+/// loading spinner
 class LoadingView extends StatelessWidget {
   const LoadingView({super.key});
 
@@ -77,6 +79,7 @@ class _MessageView extends StatelessWidget {
   }
 }
 
+/// error message widget with Try Again button
 class ErrorView extends StatelessWidget {
   const ErrorView({super.key, required this.type, required this.onRetry});
 
