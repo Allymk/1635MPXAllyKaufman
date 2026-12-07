@@ -4,6 +4,7 @@ import 'package:mpx/app.dart';
 import 'package:mpx/viewmodels/swipes_viewmodel.dart';
 import 'package:mpx/widgets/flip_card.dart';
 import 'package:mpx/widgets/swipe_card.dart';
+import 'package:flutter/services.dart';
 
 import '../fake_data.dart';
 
@@ -15,6 +16,27 @@ void usePhoneSize(WidgetTester tester) {
   tester.view.physicalSize = const Size(1080, 2400);
   tester.view.devicePixelRatio = 3.0;
   addTearDown(tester.view.reset);
+}
+
+/// records every haptic request the app makes
+List<String> _recordHaptics(WidgetTester tester) {
+  final calls = <String>[];
+  tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+    SystemChannels.platform,
+    (MethodCall call) async {
+      if (call.method == 'HapticFeedback.vibrate') {
+        calls.add(call.arguments as String);
+      }
+      return null;
+    },
+  );
+  addTearDown(
+    () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      SystemChannels.platform,
+      null,
+    ),
+  );
+  return calls;
 }
 
 void main() {
@@ -67,6 +89,34 @@ void main() {
 
       expect(find.text('Try again'), findsNothing);
       expect(find.byType(SwipeCard), findsOneWidget);
+    });
+
+    testWidgets('Testing haptic feedback when liking a movie', (tester) async {
+      usePhoneSize(tester);
+      final haptics = _recordHaptics(tester);
+
+      await tester.pumpWidget(createApp(FakeMovieRepository()));
+      await tester.pumpAndSettle();
+
+      await tester.drag(find.byType(SwipeCard), const Offset(400, 0));
+      await tester.pumpAndSettle();
+
+      expect(haptics, ['HapticFeedbackType.mediumImpact']);
+    });
+
+    testWidgets('Testing haptic feedback when disliking a movie', (
+      tester,
+    ) async {
+      usePhoneSize(tester);
+      final haptics = _recordHaptics(tester);
+
+      await tester.pumpWidget(createApp(FakeMovieRepository()));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.byTooltip('Dislike'));
+      await tester.pumpAndSettle();
+
+      expect(haptics, ['HapticFeedbackType.lightImpact']);
     });
   });
 }
